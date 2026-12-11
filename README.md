@@ -1,6 +1,6 @@
 # Aaron Partin
 
-**Senior Data Scientist | Applied Machine Learning, Causal Inference & Production GenAI**  
+**Data Scientist | Applied ML, Predictive Analytics & Production AI**  
 Saint Johns / Jacksonville, FL · [LinkedIn](https://www.linkedin.com/in/aaron-partin)
 
 I build statistical, ML, and GenAI systems—and own them from raw data and leakage audits through FastAPI, Docker, and AWS ECS. My production work in sports & event analytics is proprietary, so this GitHub houses **public, reproducible analogs** on open datasets: **temporal validation, calibration, causal inference, and deterministic evaluation** over hype.
